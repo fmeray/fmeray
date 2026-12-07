@@ -6,7 +6,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Olive](#olive) | AI personal shopper for independent German fashion brands | Pinecone, LangGraph, OpenAI, Streamlit |
+| [Olive](#olive) | AI personal shopper for independent German fashion brands | Pinecone, LangGraph, OpenAI, Streamlit, LangSmith |
 | [Green Warehouse Network](#green-warehouse-network) | CO₂- or cost-optimal warehouse network with backup sites and a what-if chat agent | PuLP, LangGraph, OpenAI, Streamlit |
 | [FREITAG AI Content Studio](#freitag-ai-content-studio) | On-brand, source-grounded marketing drafts with human approval | Pinecone, OpenAI, Gradio |
 | [AI Podcast Studio](#ai-podcast-studio) | Turns academic PDFs into short audio recaps | OpenAI, pydub, Gradio |
