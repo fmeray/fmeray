@@ -1,6 +1,8 @@
 # Hi, I'm Fatma
 
-**AI & Automation Analyst** working between business and technology. I turn complex processes and fragmented data into something structured, useful and actionable.
+**AI & Automation Analyst**. I build LLM and agent-based solutions and automate business workflows, with a background in supply chain and finance.
+
+Before moving into AI, I spent time at DHL Supply Chain and Linedata, where I automated financial workflows, built KPI reporting with Python, SQL and Power BI, and coordinated 25+ stakeholders across Finance, IT and Operations on a global dashboard. I like projects where data, process knowledge and AI come together to make real work easier.
 
 ## Featured Projects
 
